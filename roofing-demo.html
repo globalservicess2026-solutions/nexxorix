@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lone Star Premier Roofing | Dallas–Fort Worth Roof Repair & Replacement</title>
+  <meta name="description" content="Licensed & insured Dallas–Fort Worth roofing contractors. Free same-day storm & hail damage roof inspections, repairs, and full replacements." />
+  <style>
+    :root {
+      --primary: #0f172a;
+      --accent: #ea580c;
+      --accent-hover: #c2410c;
+      --light-bg: #f8fafc;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --success: #16a34a;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      color: var(--text);
+      line-height: 1.6;
+      background: #ffffff;
+    }
+
+    /* Agency Demo Top Banner */
+    .agency-demo-bar {
+      background: #111827;
+      color: #f9fafb;
+      text-align: center;
+      padding: 10px 16px;
+      font-size: 0.88rem;
+      border-bottom: 2px solid var(--accent);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .agency-demo-bar a {
+      color: #fb923c;
+      font-weight: 700;
+      text-decoration: underline;
+      margin-left: 6px;
+    }
+
+    /* Main Contractor Header */
+    header {
+      background: #ffffff;
+      border-bottom: 1px solid var(--border);
+      padding: 16px 20px;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .nav-flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .logo {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--primary);
+      letter-spacing: -0.5px;
+    }
+
+    .logo span {
+      color: var(--accent);
+    }
+
+    .header-cta {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .phone-btn {
+      background: var(--primary);
+      color: #ffffff;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      color: #ffffff;
+      padding: 64px 0;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(234, 88, 12, 0.2);
+      color: #fdba74;
+      border: 1px solid rgba(234, 88, 12, 0.5);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      line-height: 1.2;
+      margin-bottom: 16px;
+      font-weight: 800;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      color: #cbd5e1;
+      margin-bottom: 24px;
+    }
+
+    .hero-bullets {
+      list-style: none;
+      margin-bottom: 24px;
+    }
+
+    .hero-bullets li {
+      margin-bottom: 10px;
+      font-size: 1rem;
+      color: #f1f5f9;
+    }
+
+    .hero-bullets li::before {
+      content: "✓ ";
+      color: #4ade80;
+      font-weight: 800;
+      margin-right: 6px;
+    }
+
+    /* Quote Form Card */
+    .form-card {
+      background: #ffffff;
+      color: var(--text);
+      padding: 28px;
+      border-radius: 12px;
+      box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.25);
+    }
+
+    .form-card h2 {
+      font-size: 1.4rem;
+      color: var(--primary);
+      margin-bottom: 6px;
+    }
+
+    .form-card p {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 5px;
+      color: var(--primary);
+    }
+
+    .form-group input,
+    .form-group select {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      font-size: 0.95rem;
+    }
+
+    .submit-btn {
+      width: 100%;
+      background: var(--accent);
+      color: #ffffff;
+      border: none;
+      padding: 14px;
+      border-radius: 6px;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .submit-btn:hover {
+      background: var(--accent-hover);
+    }
+
+    .form-note {
+      text-align: center;
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-top: 10px;
+    }
+
+    .form-success {
+      display: none;
+      background: #f0fdf4;
+      border: 1px solid #86efac;
+      color: #166534;
+      padding: 16px;
+      border-radius: 8px;
+      text-align: center;
+      font-weight: 600;
+    }
+
+    /* Trust Bar */
+    .trust-bar {
+      background: var(--light-bg);
+      border-bottom: 1px solid var(--border);
+      padding: 20px 0;
+    }
+
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      text-align: center;
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: var(--primary);
+    }
+
+    /* Sections */
+    section {
+      padding: 64px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 40px;
+    }
+
+    .section-title h2 {
+      font-size: 2rem;
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+
+    .section-title p {
+      color: var(--muted);
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 28px;
+    }
+
+    .step-num {
+      display: inline-block;
+      background: #fff7ed;
+      color: var(--accent);
+      font-weight: 800;
+      padding: 4px 12px;
+      border-radius: 6px;
+      margin-bottom: 12px;
+      font-size: 0.85rem;
+    }
+
+    .card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 8px;
+      color: var(--primary);
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    /* Reviews */
+    .bg-light {
+      background: var(--light-bg);
+    }
+
+    .stars {
+      color: #f59e0b;
+      font-size: 1.1rem;
+      margin-bottom: 10px;
+    }
+
+    .reviewer {
+      margin-top: 14px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--primary);
+    }
+
+    /* Service Areas */
+    .areas-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .area-pill {
+      background: var(--light-bg);
+      border: 1px solid var(--border);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: var(--primary);
+    }
+
+    /* Bottom CTA */
+    .bottom-cta {
+      background: var(--primary);
+      color: #ffffff;
+      text-align: center;
+      padding: 56px 20px;
+    }
+
+    .bottom-cta h2 {
+      font-size: 2rem;
+      margin-bottom: 12px;
+    }
+
+    .bottom-cta p {
+      color: #cbd5e1;
+      margin-bottom: 24px;
+      font-size: 1.05rem;
+    }
+
+    .cta-orange {
+      display: inline-block;
+      background: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      padding: 14px 28px;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 1rem;
+    }
+
+    /* Footer */
+    footer {
+      background: #090d16;
+      color: #94a3b8;
+      text-align: center;
+      padding: 24px 20px;
+      font-size: 0.85rem;
+    }
+
+    footer a {
+      color: #fb923c;
+      text-decoration: none;
+    }
+
+    /* Mobile Sticky Bar */
+    .mobile-sticky {
+      display: none;
+    }
+
+    @media (max-width: 860px) {
+      .hero-grid,
+      .grid-3,
+      .trust-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero h1 {
+        font-size: 1.9rem;
+      }
+
+      .mobile-sticky {
+        display: flex;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background: #ffffff;
+        border-top: 1px solid var(--border);
+        padding: 10px;
+        gap: 10px;
+        z-index: 999;
+      }
+
+      .mobile-sticky a {
+        flex: 1;
+        text-align: center;
+        padding: 12px;
+        border-radius: 6px;
+        font-weight: 700;
+        text-decoration: none;
+        font-size: 0.92rem;
+      }
+
+      .sticky-call {
+        background: var(--primary);
+        color: #ffffff;
+      }
+
+      .sticky-quote {
+        background: var(--accent);
+        color: #ffffff;
+      }
+
+      body {
+        padding-bottom: 64px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Agency Portfolio Demo Banner -->
+  <div class="agency-demo-bar">
+    Sample High-Converting Roofing Landing Page built by <strong>NEXXORIX DIGITAL SOLUTIONS</strong>.
+    <a href="https://nexorixdigitalsolutions.com/contact.html">Want a custom page like this for your business? Book a Free Call →</a>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav-flex">
+      <div class="logo">LONE STAR <span>ROOFING</span></div>
+      <div class="header-cta">
+        <span style="font-size: 0.88rem; color: #475569; font-weight: 600;">Dallas–Fort Worth, TX</span>
+        <a href="tel:+18102789121" class="phone-btn">📞 (214) 555-0194</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">Dallas–Fort Worth Storm & Hail Specialists</span>
+        <h1>Fast, Reliable Roof Repair & Replacement in DFW</h1>
+        <p>Protect your home with Texas-licensed roofing experts. Get a same-day photo inspection, honest repair options, or full insurance claim assistance.</p>
+        <ul class="hero-bullets">
+          <li>Free 20-Minute Drone & Photo Roof Inspection</li>
+          <li>Direct Insurance Claim Documentation & Support</li>
+          <li>1-Day Full Roof Replacement on Most Homes</li>
+          <li>10-Year Workmanship Warranty + Manufacturer Coverage</li>
+        </ul>
+      </div>
+
+      <!-- 3-Field Lead Capture Form -->
+      <div class="form-card" id="quote-form">
+        <h2>Get Your Free Roof Estimate</h2>
+        <p>Takes 30 seconds. A local DFW estimator will reach out shortly.</p>
+
+        <form id="demoLeadForm">
+          <div class="form-group">
+            <label for="fullName">Full Name *</label>
+            <input type="text" id="fullName" placeholder="e.g. John Miller" required />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number *</label>
+            <input type="tel" id="phone" placeholder="e.g. (214) 555-0142" required />
+          </div>
+          <div class="form-group">
+            <label for="service">What Do You Need Help With? *</label>
+            <select id="service" required>
+              <option value="Free Storm / Hail Inspection">Free Storm / Hail Inspection</option>
+              <option value="Roof Leak / Repair">Roof Leak / Repair</option>
+              <option value="Full Roof Replacement">Full Roof Replacement</option>
+              <option value="Insurance Claim Estimate">Insurance Claim Estimate</option>
+            </select>
+          </div>
+          <button type="submit" class="submit-btn">Get My Free Estimate →</button>
+          <p class="form-note">🔒 No spam. No obligation. 100% free inspection.</p>
+        </form>
+
+        <div class="form-success" id="formSuccess">
+          ✅ Demo Lead Captured! In a live campaign, your customer immediately receives an SMS confirmation and your team gets an instant phone alert within 10 seconds.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Bar -->
+  <div class="trust-bar">
+    <div class="container trust-grid">
+      <div>★★★★★ 4.9 Google Rating</div>
+      <div>🛡️ Licensed & Insured in TX</div>
+      <div>⛈️ Hail & Wind Claim Experts</div>
+      <div>⚡ Same-Day DFW Inspections</div>
+    </div>
+  </div>
+
+  <!-- 3-Step Process -->
+  <section>
+    <div class="container">
+      <div class="section-title">
+        <h2>How Our Simple 3-Step Process Works</h2>
+        <p>No pushy sales tactics—just clear photos, honest pricing, and fast installation.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <span class="step-num">STEP 01</span>
+          <h3>Free 20-Minute Inspection</h3>
+          <p>We inspect shingles, flashing, vents, and gutters and show you high-resolution photos of any storm or wear damage.</p>
+        </div>
+        <div class="card">
+          <span class="step-num">STEP 02</span>
+          <h3>Clear Quote or Claim Help</h3>
+          <p>Receive an itemized written estimate—or let our specialists meet your insurance adjuster to ensure nothing gets missed.</p>
+        </div>
+        <div class="card">
+          <span class="step-num">STEP 03</span>
+          <h3>Clean 1-Day Installation</h3>
+          <p>Our crew completes most roof replacements in a single day, followed by a full magnetic nail sweep of your yard and driveway.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="bg-light">
+    <div class="container">
+      <div class="section-title">
+        <h2>Trusted by Homeowners Across Dallas–Fort Worth</h2>
+        <p>See why local DFW families recommend our crew after every storm.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="stars">★★★★★</div>
+          <p>"After the spring hailstorm, they inspected our roof the same afternoon, walked us through the insurance claim, and finished the entire roof in one day."</p>
+          <div class="reviewer">— Mark R., Plano, TX</div>
+        </div>
+        <div class="card">
+          <div class="stars">★★★★★</div>
+          <p>"Honest crew. Two other companies told us we needed a full replacement, but Lone Star fixed the flashing leak for a fraction of the price."</p>
+          <div class="reviewer">— Sarah T., Fort Worth, TX</div>
+        </div>
+        <div class="card">
+          <div class="stars">★★★★★</div>
+          <p>"Fast communication from start to finish and spotless cleanup afterward. Not a single nail left in our driveway."</p>
+          <div class="reviewer">— David K., Frisco, TX</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service Areas -->
+  <section>
+    <div class="container" style="text-align: center;">
+      <div class="section-title" style="margin-bottom: 20px;">
+        <h2>Proudly Serving the Entire DFW Metroplex</h2>
+        <p>Local crews ready for rapid inspections and emergency tarping across North Texas.</p>
+      </div>
+      <div class="areas-list">
+        <span class="area-pill">Dallas</span>
+        <span class="area-pill">Fort Worth</span>
+        <span class="area-pill">Plano</span>
+        <span class="area-pill">Frisco</span>
+        <span class="area-pill">McKinney</span>
+        <span class="area-pill">Arlington</span>
+        <span class="area-pill">Irving</span>
+        <span class="area-pill">Garland</span>
+        <span class="area-pill">Denton</span>
+        <span class="area-pill">Southlake</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bottom CTA -->
+  <div class="bottom-cta">
+    <div class="container">
+      <h2>Need a Roof Inspection or Repair Estimate Today?</h2>
+      <p>Book your free, no-obligation inspection in 30 seconds or speak directly with our DFW team.</p>
+      <a href="#quote-form" class="cta-orange">Request My Free Estimate ↑</a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p><strong>Demo Concept Landing Page</strong> — Designed & Built by <a href="https://nexorixdigitalsolutions.com/">NEXXORIX DIGITAL SOLUTIONS</a> | Call/Text Us: +1 (810) 278-9121</p>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bottom Bar -->
+  <div class="mobile-sticky">
+    <a href="tel:+18102789121" class="sticky-call">📞 Call Now</a>
+    <a href="#quote-form" class="sticky-quote">Free Estimate</a>
+  </div>
+
+  <script>
+    document.getElementById("demoLeadForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      this.style.display = "none";
+      document.getElementById("formSuccess").style.display = "block";
+    });
+  </script>
+
+</body>
+</html>
